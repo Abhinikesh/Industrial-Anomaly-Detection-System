@@ -2,6 +2,8 @@
 
 Real-time predictive maintenance for 3 machine fleets — Isolation Forest + PyTorch Autoencoder, FastAPI backend, React dashboard.
 
+live demo -: https://industrial-anomaly-detection-system.vercel.app/
+
 | Machine Type | Dataset | Sensors |
 |---|---|---|
 | `milling_machine` | AI4I 2020 (UCI) | air_temp, process_temp, rpm, torque, tool_wear |
