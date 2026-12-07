@@ -38,7 +38,10 @@ DATA_PATH  = os.path.join(SCRIPT_DIR, "../../data/raw/ai4i2020.csv")
 # Default cadence — can be overridden via CLI
 SIMULATION_SPEED = 1.0   # seconds
 
-INGEST_URL = "http://localhost:8000/ingest"
+INGEST_URL = os.getenv(
+    "INGEST_URL",
+    "http://localhost:8000/ingest"
+)
 
 # Machine-type tag for every reading sent by this simulator
 MACHINE_TYPE = "milling_machine"
