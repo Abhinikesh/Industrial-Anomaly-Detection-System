@@ -5,7 +5,7 @@ import {
   Tooltip, Legend, ResponsiveContainer,
 } from "recharts";
 
-const API_BASE = "http://localhost:8000";
+const API_BASE = import.meta.env.VITE_API_BASE || "http://localhost:8000";
 
 // ── Machine type config ────────────────────────────────────────────────────────
 // Each machine type declares: label, icon, API key, sensor charts, and table columns.
